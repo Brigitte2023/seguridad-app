@@ -3,27 +3,63 @@
   <head>
     <meta charset="UTF-8" />
     <title>Registro de Usuarios</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h2>Formulario de Registro</h2>
-
     <form action="procesar.php" method="POST">
-      <label>Nombre:</label><br />
-      <input type="text" name="nombre" required /><br /><br />
+      <h2>Formulario de Registro</h2>
+      <p>Ingresa la siguiente información:</p>
+      <div class="input-wrapper">
+        <input
+          type="text"
+          name="nombre"
+          placeholder="nombre"
+          required
+        />
+        <img class="input-icon" src="images/name.svg" alt="icono usuario">
+      </div>
 
-      <label>Email:</label><br />
-      <input type="email" name="email" required /><br /><br />
+      <div class="input-wrapper">
+        <input
+          type="email"
+          name="email"
+          required
+          placeholder="email"
+        />
+        <img class="input-icon" src="images/email.svg" alt="icono email">
+      </div>
 
-      <label>Contraseña:</label><br />
-      <input type="password" name="password" required /><br /><br />
+      <div class="input-wrapper">
+        <input
+          type="password"
+          name="password"
+          required
+          placeholder="contraseña"
+        />
+        <img class="input-icon" src="images/password.svg" alt="icono contraseña">
+      </div>
 
-      <label>Edad:</label><br />
-      <input type="number" name="edad" required /><br /><br />
+      <div class="input-wrapper">
+        <input
+          type="number"
+          name="edad"
+          required
+          placeholder="edad"
+        />
+        <img class="input-icon" src="images/edad.svg" alt="icono edad">
+      </div>
 
-      <label>Fecha de Registro:</label><br />
-      <input type="date" name="fecha_registro" required /><br /><br />
+      <div class="input-wrapper">
+        <input
+          type="date"
+          name="fecha_registro"
+          required
+          placeholder="fecha de registro"
+        />
+        <img class="input-icon" src="images/date.svg" alt="icono date">
+      </div>
 
-      <button type="submit">Registrar</button>
+      <button type="submit" class="btn">Registrar</button>
     </form>
   </body>
 </html>

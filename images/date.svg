@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800px"
+   height="800px"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="calendar-search-svgrepo-com.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3">
+    <linearGradient
+       id="paint0_linear_575_34"
+       x1="9.375"
+       y1="0"
+       x2="9.375"
+       y2="25"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.83447908,0,0,0.83447908,24.084335,2.1449109)">
+      <stop
+         stop-color="#7B27DD"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#3606B2"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#paint0_linear_575_34"
+       id="linearGradient4"
+       x1="12.258043"
+       y1="1.7580701"
+       x2="12.258043"
+       y2="22.773746"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.513125"
+     inkscape:cx="547.62485"
+     inkscape:cy="558.34348"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3" />
+  <path
+     id="path1"
+     style="fill:url(#linearGradient4)"
+     d="M 7.0000195 1.7500195 C 6.5858103 1.7500195 6.2500195 2.0858103 6.2500195 2.5000195 L 6.2500195 4.0792383 C 4.8106925 4.1944881 3.8657611 4.4773444 3.1715625 5.171543 C 2.4773639 5.8657416 2.1945076 6.8106728 2.0792578 8.25 L 21.920684 8.25 C 21.805484 6.8106728 21.522577 5.8657416 20.828379 5.171543 C 20.134181 4.4773444 19.189278 4.1944881 17.74998 4.0792383 L 17.74998 2.5000195 C 17.74998 2.0858103 17.41418 1.7500195 16.99998 1.7500195 C 16.585782 1.7500195 16.24998 2.0858103 16.24998 2.5000195 L 16.24998 4.0129102 C 15.584682 4.0000102 14.83898 4.0000195 13.99998 4.0000195 L 10.00002 4.0000195 C 9.1609908 4.0000195 8.4152883 4.0000102 7.7500195 4.0129102 L 7.7500195 2.5000195 C 7.7500195 2.0858103 7.4142287 1.7500195 7.0000195 1.7500195 z M 2.0128711 9.75 C 1.9999711 10.415298 1.9999805 11.161002 1.9999805 12 L 1.9999805 13.99998 C 1.9999805 17.771174 1.9999949 19.656881 3.1715625 20.828379 C 4.3431401 21.999977 6.2287866 22.00002 10.00002 22.00002 L 13.99998 22.00002 C 14.20528 22.00002 14.405019 21.999985 14.599219 21.999785 C 13.467721 21.036787 12.75 19.602196 12.75 18 C 12.75 15.100506 15.100506 12.75 18 12.75 C 19.602196 12.75 21.036787 13.467721 21.999785 14.599219 C 21.999985 14.405019 22.00002 14.20528 22.00002 13.99998 L 22.00002 12 C 22.00002 11.161002 22.000029 10.415298 21.987129 9.75 L 2.0128711 9.75 z M 18 14.25 C 15.928902 14.25 14.25 15.928902 14.25 18 C 14.25 20.071098 15.928902 21.75 18 21.75 C 18.764299 21.75 19.475208 21.521271 20.068008 21.128672 L 21.469687 22.530293 C 21.762587 22.823193 22.237393 22.823193 22.530293 22.530293 C 22.823193 22.237393 22.823193 21.762587 22.530293 21.469687 L 21.128672 20.068008 C 21.521271 19.475208 21.75 18.764299 21.75 18 C 21.75 15.928902 20.071098 14.25 18 14.25 z M 18 15.75 C 19.242599 15.75 20.25 16.757401 20.25 18 C 20.25 19.242599 19.242599 20.25 18 20.25 C 16.757401 20.25 15.75 19.242599 15.75 18 C 15.75 16.757401 16.757401 15.75 18 15.75 z " />
+</svg>
